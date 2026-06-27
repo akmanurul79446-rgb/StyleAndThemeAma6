@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">StyleAndThemeAma6</string>
+    <string name="txt_android_dev">Android Developer</string>
+    <string name="btn_submit">Submit</string>
+</resources>
